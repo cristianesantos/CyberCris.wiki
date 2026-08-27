@@ -1,3 +1,3 @@
 Welcome to the CyberCris wiki!
 
-Projeto - Lest Defen - 27-08-2026
+Projeto - Lest Defend - 27-08-2026
